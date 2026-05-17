@@ -7,28 +7,34 @@
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
 <body>
 
     <!--NAVBAR-->
-    <nav>
+<nav>
 
-        <a href="index.html" class="logo-contenedor">
-            <img src="img/logo.png" alt="Bella Infancia" class="logo">
-        </a>
+    <input type="checkbox" id="menu-toggle">
 
-        <div class="menu">
-            <a href="#">Inicio</a>
-            <a href="#nosotros">Nosotros</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#horarios">Horarios</a>
-            <a href="#galeria">Galería</a>
-            <a href="#contacto">Contacto</a>
-        </div>
+    <a href="index.html" class="logo-contenedor">
+        <img src="img/logo.png" alt="Bella Infancia" class="logo">
+    </a>
 
-    </nav>
+    <label for="menu-toggle" class="hamburguesa">
+        <i class="fa-solid fa-bars"></i>
+    </label>
 
+    <div class="menu">
+        <a href="#">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+
+</nav>
     <!--PORTADA / HERO-->
 <section class="portada">
 
@@ -211,38 +217,70 @@ loading="lazy">
     </section>
 
     <!--FORMULARIO DE CONTACTO-->
-    <section id="contacto" class="sec-contacto">
+<section id="contacto" class="sec-contacto">
 
-        <h2>Contáctanos</h2>
-        <p class="sec-subtitulo">¿Tienes alguna pregunta? Escríbenos y te respondemos pronto.</p>
+    <h2>Contáctanos</h2>
+    <p class="sec-subtitulo">
+        ¿Tienes alguna pregunta? Escríbenos y te respondemos pronto.
+    </p>
 
-        <div class="form-contenedor">
+    <form action="guardar.php" method="POST" class="form-contenedor">
 
-            <div class="form-fila">
-                <label for="nombre">Nombre completo <span class="obligatorio">*</span></label>
-                <input type="text" id="nombre" name="nombre" placeholder="Ej: María García" required>
+        <div class="form-fila">
+            <label for="nombre">
+                Nombre completo
+                <span class="obligatorio">*</span>
+            </label>
+
+            <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Ej: María García"
+                required
+            >
+        </div>
+
+        <div class="form-fila">
+            <label for="correo">
+                Correo electrónico
+                <span class="obligatorio">*</span>
+            </label>
+
+            <input
+                type="email"
+                id="correo"
+                name="correo"
+                placeholder="Ej: mariag@gmail.com"
+                required
+            >
+        </div>
+
+        <div class="form-fila form-fila-mensaje">
+
+            <div class="mensaje-col">
+                <label for="mensaje">
+                    Mensaje
+                    <span class="opcional">(opcional)</span>
+                </label>
+
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="4"
+                    placeholder="Cuéntanos en qué podemos ayudarte..."
+                ></textarea>
             </div>
 
-            <div class="form-fila">
-                <label for="correo">Correo electrónico <span class="obligatorio">*</span></label>
-                <input type="email" id="correo" name="correo" placeholder="Ej: mariag@gmail.com" required>
-            </div>
-
-
-            
-            <div class="form-fila form-fila-mensaje">
-                <div class="mensaje-col">
-                    <label for="mensaje">Mensaje <span class="opcional">(opcional)</span></label>
-                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
-                </div>
-                <div class="btn-col">
-                    <button type="submit">Enviar</button>
-                </div>
+            <div class="btn-col">
+                <button type="submit">Enviar</button>
             </div>
 
         </div>
 
-    </section>
+    </form>
+
+</section>
 
     <!-- FOOTER-->
 <footer class="footer">

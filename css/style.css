@@ -670,3 +670,262 @@ tr:hover td {
     font-size: 13px;
 }
 
+/* ==== MOBILE === */
+    #menu-toggle{
+    display: none;
+    }
+
+    .hamburguesa{
+    display: none;
+    }
+
+@media screen and (max-width: 768px){
+
+    body{
+        min-width: 100%;
+        overflow-x: hidden;
+    }
+
+    nav{
+        padding: 0 20px;
+        height: 75px;
+    }
+
+    .logo{
+        width: 135px;
+        margin-top: 5px;
+    }
+
+    .hamburguesa{
+        display: block;
+        color: white;
+        font-size: 32px;
+        cursor: pointer;
+        z-index: 3000;
+    }
+
+    .menu{
+        position: fixed;
+
+        top: 0;
+        right: -100%;
+
+        width: 260px;
+        height: 100vh;
+
+        background: linear-gradient(to bottom, #d291ff, #ff8fab);
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: flex-start;
+        justify-content: flex-start;
+
+        padding-top: 100px;
+        padding-left: 30px;
+
+        gap: 25px;
+
+        transition: 0.4s ease;
+
+        z-index: 2500;
+
+        box-shadow: -5px 0 20px rgba(0,0,0,0.25);
+    }
+
+    .menu a{
+        font-size: 20px;
+        color: white;
+        font-weight: 700;
+    }
+
+    #menu-toggle:checked ~ .menu{
+        right: 0;
+    }
+
+    section{
+        padding: 60px 20px;
+    }
+
+    section h2{
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .sec-subtitulo{
+        font-size: 17px;
+    }
+
+    .portada{
+        height: auto;
+        padding: 50px 20px 70px;
+        justify-content: center;
+        text-align: center;
+        padding-left: 20px;
+    }
+
+    .texto-portada{
+        width: 100%;
+        padding: 30px 22px;
+    }
+
+    .texto-portada h1{
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .texto-portada p{
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .btn-portada{
+        font-size: 17px;
+        padding: 14px 24px;
+    }
+
+    .sec-nosotros{
+        padding: 40px 20px;
+    }
+
+    .nosotros-grid{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .nosotros-texto h2{
+        text-align: center;
+    }
+
+    .nosotros-texto p{
+        font-size: 17px;
+         text-align: justify;
+    }
+
+    .nosotros-imagen{
+    flex: 0 0 250px;
+    }
+
+    .nosotros-imagen img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    }
+
+    /* SERVICIOS */
+    .contenedor-servicios{
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .caja{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .caja h3{
+        font-size: 26px;
+    }
+
+    .caja p,
+    .lista-caja li{
+        font-size: 17px;
+    }
+
+    .lista-elegirnos li{
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    /* HORARIOS */
+    .tabla-horario{
+        width: 100%;
+    }
+
+    .tabla-horario th,
+    .tabla-horario td{
+        font-size: 17px;
+        padding: 15px 10px;
+    }
+
+    /* GALERÍA */
+    .galeria-grid{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .galeria-grid img{
+        width: 100%;
+        height: auto;
+    }
+
+    .videos-grid{
+        flex-direction: column;
+    }
+
+    .videos-grid video{
+        width: 100%;
+    }
+
+    /* MAPA */
+    .mapa-contenedor iframe{
+        height: 300px;
+    }
+
+    /* FORMULARIO */
+    .form-contenedor{
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .form-fila label{
+        font-size: 16px;
+    }
+
+    .form-fila input,
+    .mensaje-col textarea{
+        font-size: 16px;
+        padding: 14px;
+    }
+
+   .form-fila-mensaje{
+    flex-direction: column;
+    }
+
+    .mensaje-col{
+    width: 100%;
+    }
+
+    .btn-col{
+        width: 100%;
+    }
+
+    .btn-col button{
+        width: 100%;
+        font-size: 17px;
+        padding: 14px;
+    }
+
+    /* FOOTER */
+    .footer-contenedor{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .footer-info h3{
+        font-size: 28px;
+    }
+
+    .footer-info p,
+    .footer-redes a{
+        font-size: 17px;
+    }
+
+    .footer-img img{
+    width: 220px;
+    height: 150px;
+    }
+}
